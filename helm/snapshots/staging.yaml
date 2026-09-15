@@ -37,6 +37,7 @@ data:
   DJANGO_DEBUG: "false"
   DJANGO_TIME_ZONE: "UTC"
   EMAIL_USE_TLS: "true"
+  HEALTH_CHECK_DISK_USAGE_MAX: "none"
   SENTRY_PROFILE_SAMPLE_RATE: "0.5"
   SENTRY_TRACES_SAMPLE_RATE: "0.5"
   SESSION_COOKIE_DOMAIN: ".alert-hub.example.com"
@@ -88,7 +89,7 @@ spec:
     metadata:
       annotations:
         checksum/secret: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
-        checksum/configmap: 5b99de321ffccdadbc227520062004b8191f92941103aef7fb7380c9d8d4c82c
+        checksum/configmap: 52463e619481b87bab9c88609845f9f23d6b6b3dc3b6e0bb2ea32d4929829953
       labels:
         app: alert-hub-staging
         component: api
@@ -198,7 +199,7 @@ spec:
     metadata:
       annotations:
         checksum/secret: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
-        checksum/configmap: 5b99de321ffccdadbc227520062004b8191f92941103aef7fb7380c9d8d4c82c
+        checksum/configmap: 52463e619481b87bab9c88609845f9f23d6b6b3dc3b6e0bb2ea32d4929829953
       labels:
         app: alert-hub-staging
         component: worker-addon
@@ -301,7 +302,7 @@ spec:
     metadata:
       annotations:
         checksum/secret: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
-        checksum/configmap: 5b99de321ffccdadbc227520062004b8191f92941103aef7fb7380c9d8d4c82c
+        checksum/configmap: 52463e619481b87bab9c88609845f9f23d6b6b3dc3b6e0bb2ea32d4929829953
       labels:
         app: alert-hub-staging
         component: worker
@@ -413,7 +414,7 @@ spec:
     metadata:
       annotations:
         checksum/secret: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
-        checksum/configmap: 5b99de321ffccdadbc227520062004b8191f92941103aef7fb7380c9d8d4c82c
+        checksum/configmap: 52463e619481b87bab9c88609845f9f23d6b6b3dc3b6e0bb2ea32d4929829953
       labels:
         app: alert-hub-staging
         component: worker
@@ -524,7 +525,7 @@ spec:
     metadata:
       annotations:
         checksum/secret: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
-        checksum/configmap: 5b99de321ffccdadbc227520062004b8191f92941103aef7fb7380c9d8d4c82c
+        checksum/configmap: 52463e619481b87bab9c88609845f9f23d6b6b3dc3b6e0bb2ea32d4929829953
       labels:
         app: alert-hub-staging
         component: hook
@@ -602,7 +603,7 @@ spec:
     metadata:
       annotations:
         checksum/secret: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
-        checksum/configmap: 5b99de321ffccdadbc227520062004b8191f92941103aef7fb7380c9d8d4c82c
+        checksum/configmap: 52463e619481b87bab9c88609845f9f23d6b6b3dc3b6e0bb2ea32d4929829953
       labels:
         app: alert-hub-staging
         component: hook
@@ -678,7 +679,7 @@ spec:
     metadata:
       annotations:
         checksum/secret: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
-        checksum/configmap: 5b99de321ffccdadbc227520062004b8191f92941103aef7fb7380c9d8d4c82c
+        checksum/configmap: 52463e619481b87bab9c88609845f9f23d6b6b3dc3b6e0bb2ea32d4929829953
       labels:
         app: alert-hub-staging
         component: hook

@@ -37,6 +37,7 @@ data:
   DJANGO_DEBUG: "false"
   DJANGO_TIME_ZONE: "UTC"
   EMAIL_USE_TLS: "true"
+  HEALTH_CHECK_DISK_USAGE_MAX: "none"
   SENTRY_PROFILE_SAMPLE_RATE: "0.2"
   SENTRY_TRACES_SAMPLE_RATE: "0.2"
   SESSION_COOKIE_DOMAIN: ".alert-hub.example.com"
@@ -89,7 +90,7 @@ spec:
     metadata:
       annotations:
         checksum/secret: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
-        checksum/configmap: 6e9ca2c1103e899893481e7fcc324399d30100e833d70721111557bc4d67aaab
+        checksum/configmap: acbb36cf39340e7d5f693b00c0f3be61fd30790d78cb18bc0f31b799e7b164f5
       labels:
         app: alert-hub-production
         component: api
@@ -199,7 +200,7 @@ spec:
     metadata:
       annotations:
         checksum/secret: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
-        checksum/configmap: 6e9ca2c1103e899893481e7fcc324399d30100e833d70721111557bc4d67aaab
+        checksum/configmap: acbb36cf39340e7d5f693b00c0f3be61fd30790d78cb18bc0f31b799e7b164f5
       labels:
         app: alert-hub-production
         component: worker-addon
@@ -302,7 +303,7 @@ spec:
     metadata:
       annotations:
         checksum/secret: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
-        checksum/configmap: 6e9ca2c1103e899893481e7fcc324399d30100e833d70721111557bc4d67aaab
+        checksum/configmap: acbb36cf39340e7d5f693b00c0f3be61fd30790d78cb18bc0f31b799e7b164f5
       labels:
         app: alert-hub-production
         component: worker
@@ -414,7 +415,7 @@ spec:
     metadata:
       annotations:
         checksum/secret: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
-        checksum/configmap: 6e9ca2c1103e899893481e7fcc324399d30100e833d70721111557bc4d67aaab
+        checksum/configmap: acbb36cf39340e7d5f693b00c0f3be61fd30790d78cb18bc0f31b799e7b164f5
       labels:
         app: alert-hub-production
         component: worker
@@ -525,7 +526,7 @@ spec:
     metadata:
       annotations:
         checksum/secret: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
-        checksum/configmap: 6e9ca2c1103e899893481e7fcc324399d30100e833d70721111557bc4d67aaab
+        checksum/configmap: acbb36cf39340e7d5f693b00c0f3be61fd30790d78cb18bc0f31b799e7b164f5
       labels:
         app: alert-hub-production
         component: hook
@@ -603,7 +604,7 @@ spec:
     metadata:
       annotations:
         checksum/secret: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
-        checksum/configmap: 6e9ca2c1103e899893481e7fcc324399d30100e833d70721111557bc4d67aaab
+        checksum/configmap: acbb36cf39340e7d5f693b00c0f3be61fd30790d78cb18bc0f31b799e7b164f5
       labels:
         app: alert-hub-production
         component: hook
@@ -679,7 +680,7 @@ spec:
     metadata:
       annotations:
         checksum/secret: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
-        checksum/configmap: 6e9ca2c1103e899893481e7fcc324399d30100e833d70721111557bc4d67aaab
+        checksum/configmap: acbb36cf39340e7d5f693b00c0f3be61fd30790d78cb18bc0f31b799e7b164f5
       labels:
         app: alert-hub-production
         component: hook

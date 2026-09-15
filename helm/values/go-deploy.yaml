@@ -12,6 +12,8 @@ app:
 
   env:
     DJANGO_DEBUG: "false"
+    # Disk usage is a node-level metric here, so leave the disk check to cluster monitoring.
+    HEALTH_CHECK_DISK_USAGE_MAX: "none"
     # App Domain
     # APP_FRONTEND_HOST: XXX: go-deploy
     # APP_DOMAIN: XXX: go-deploy
