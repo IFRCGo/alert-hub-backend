@@ -1,4 +1,4 @@
 [submodule "fugit"]
 	path = fugit
-	url = git@github.com:toggle-corp/fugit.git
-	branch = v0.1.1
+	url = https://github.com/toggle-corp/fugit.git
+	branch = v0.3.3
