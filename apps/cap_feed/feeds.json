@@ -734,7 +734,7 @@
         "iso3": "KEN",
         "language": "English",
         "picUrl": "https://alert-hub.s3.amazonaws.com/images/ke-kmd-en.png",
-        "capAlertFeed": "https://cap-sources.s3.amazonaws.com/ke-kmd-en/rss.xml",
+        "capAlertFeed": "https://meteo.go.ke/api/cap/rss.xml",
         "format": "rss"
     },
     {
